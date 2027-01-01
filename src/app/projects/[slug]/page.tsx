@@ -220,6 +220,7 @@ export default async function ProjectDetailPage({
                       alt={art.alt}
                       width={960}
                       height={640}
+                      loading="eager"
                       className="h-auto w-full rounded-lg object-contain"
                     />
                   </div>

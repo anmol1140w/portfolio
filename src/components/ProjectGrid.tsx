@@ -204,7 +204,11 @@ export function ProjectGrid() {
             </div>
           </div>
 
-          <div className="mt-6 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+          <div
+            className={`mt-6 grid gap-4 md:grid-cols-2 ${
+              selectedCategory === "All" ? "" : "lg:grid-cols-3"
+            }`}
+          >
             {filtered.map((project) => (
               <ProjectCard key={project.slug} project={project} />
             ))}
