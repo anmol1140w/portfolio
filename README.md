@@ -1,36 +1,31 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Anmol Srivastava — Portfolio (`anmolsrivastava.cv`)
 
-## Getting Started
+Personal AI / ML / Applied AI & Research portfolio built with **Next.js 16 (App Router)**, **TypeScript**, **Tailwind CSS v4**, and **Recharts**. Deployed on **Vercel** with ISR (`revalidate = 3600`) for live GitHub and Hugging Face ecosystem stats — no separate backend server required.
 
-First, run the development server:
+## Highlights
+
+- **14 verified GitHub-backed project case studies** (`/projects/[slug]`) with architecture pipelines, measured benchmark tables, key engineering findings, and real evaluation plots committed from `vim-remote-sensing` and `slot-remote-sensing`.
+- **Interactive Benchmark Lab** comparing `HeteroInfer` quantization runs across CPU, Intel Arc iGPU, and Intel AI Boost NPU (`slot_ae` 2,700 images & `vim_mae` 64 images), plus EuroSAT SSL paradigm comparison.
+- **Live GitHub + Hugging Face Sync** via Next.js Server Components and `/api/stats` (with graceful static fallback so rate limits never break builds or rendering).
+- **Resume Hub** (`/resume`) comparing and serving the two tailored CV PDFs (GenAI / Applied AI Engineer & ML Research / Computer Vision).
+- **Keyboard Command Palette** (`Cmd/Ctrl + K`) to jump across case studies, resumes, email copy, and social profiles.
+- **Dynamic SEO & Social Cards** (`opengraph-image.tsx`, `sitemap.ts`, `robots.ts`, JSON-LD `Person` schema).
+
+## Local Development
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Verification
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+npm run lint
+npm run build
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Deployment
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- **Hosting:** Vercel (`anmolsrivastava.cv`)
+- **Why no Render backend:** Next.js ISR and `/api/stats` handle server-side caching cleanly with zero cold starts.
